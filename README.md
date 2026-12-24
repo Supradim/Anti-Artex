@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/supradim-logo.jpg" alt="supradim 超弦维度" width="160" />
+  <a href="https://supradim.com/">
+    <img src="assets/supradim-logo.jpg" alt="supradim 超弦维度 — Anti-Artex AI Agent Honeypot" width="160" />
+  </a>
 </p>
 
 <h1 align="center">Anti-Artex</h1>
@@ -10,6 +12,7 @@
 </p>
 
 <p align="center">
+  <a href="https://supradim.com/"><img alt="Website" src="https://img.shields.io/badge/Website-supradim.com-b8ff4e?style=flat-square&labelColor=0f130f" /></a>
   <img alt="Status" src="https://img.shields.io/badge/Status-Design%20%2F%20Early%20Access-b8ff4e?style=flat-square&labelColor=0f130f" />
   <img alt="Focus" src="https://img.shields.io/badge/Focus-AI%20Agent%20Defense-0f130f?style=flat-square" />
   <img alt="Brand" src="https://img.shields.io/badge/By-supradim%20%E8%B6%85%E5%BC%A6%E7%BB%B4%E5%BA%A6-1f2937?style=flat-square" />
@@ -78,5 +81,5 @@ Anti-Artex is strictly a **defensive deception and early-warning system** design
 ---
 
 <p align="center">
-  © 2026 supradim (超弦维度)
+  © 2026 <a href="https://supradim.com/">supradim (超弦维度)</a> · Also explore <a href="https://github.com/Supradim/supradim-security">supradim Security</a>
 </p>
